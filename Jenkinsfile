@@ -1,5 +1,5 @@
 // IBIQ-3028: Auto-enabling 30-day Active Search on IQ enablement
-// Repo: ckarthickinfoblox/IBIQ-3028-Automation, branch main
+// Repo: ckarthickinfoblox/Auto-enabling-30-day-active-search-on-IQ-enablement, branch main
 //
 // Paste this into a Pipeline job (Definition: "Pipeline script from SCM").
 pipeline {

@@ -24,7 +24,7 @@ import datetime
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # ─── Configuration ────────────────────────────────────────────────────────────
-BASE_URL    = "https://env-2a.test.infoblox.com"
+BASE_URL    = os.environ.get("BASE_URL", "https://env-2a.test.infoblox.com").rstrip("/")
 TOKEN       = os.environ.get("IB_TOKEN", "")          # set via env var
 HEADERS     = {
     "Authorization": f"token={TOKEN}",
